@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 Hi, I'm [Mohamed El Maaloum]
 
-<!--
-**mohamed4252/mohamed4252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Software Engineer  
+🚀 Building scalable web & mobile applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 💡 Passionate about Backend & System Design  
+- 🌍 Interested in Full Stack, ERP & Mobile Development  
+- ⚙️ I enjoy solving real-world problems with code  
+- 📚 Always learning new technologies  
+
+---
+
+## 🛠 Tech Stack
+
+### 👨‍💻 Programming Languages
+- Python | Java | JavaScript | PHP | SQL
+
+### ⚙️ Backend
+- Spring Boot | Flask | PHP
+
+### 🎨 Frontend
+- HTML | CSS | Bootstrap
+
+### 📱 Mobile
+- Flutter | FlutterFlow
+
+### 🔥 Backend & Mobile Services
+- Firebase
+
+### 🗄 Databases
+- PostgreSQL | MySQL
+
+### 🏢 ERP
+- Odoo
+
+### 💻 OS & Tools
+- Linux | Windows | Git | GitHub
+
+---
+
+## 📂 Featured Projects
+- 🛒 Full Stack E-commerce Platform
+- 📱 Flutter / FlutterFlow Mobile Applications
+- 🏢 Odoo ERP Custom Modules
+- 🔐 REST APIs (Spring Boot / Flask)
+- ☁️ Firebase-powered Apps
+
+---
+
+## 📊 GitHub Goals
+- ✔ Clean & scalable code  
+- ✔ Real-world projects  
+- ✔ Open source contributions  
+
+---
+
+## 📫 Contact Me
+- Email: mohamedmaaloum05@gmail.com
