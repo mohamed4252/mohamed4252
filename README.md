@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Mohamed El Maaloum]
+# 👋 Hi, I'm Mohamed El Maaloum
 
 💻 Full Stack Developer | Software Engineer  
 🚀 Building scalable web & mobile applications  
